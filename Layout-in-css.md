@@ -13,21 +13,24 @@ Ik heb bij de code van de eerste layout alles voor het eerst ingevuld:
 * Grid-template-rows. Om het aantal rijen aan te geven.
 * Grid-template-areas. om de plaats van de elementen aan te geven.
 * grid-area. Bij elk onderdeel aangegeven wat de functie van het element is.
-Hierna was het kopiëren en plakken van deze onderdelen en dat de code aanpassen naar die layout.
 
 ![Screenshot 2023-10-02 at 13 19 33](https://github.com/xxdaniquee/layout-in-css/assets/128936068/a4fc3c77-ef6d-4c21-8315-a54f3b5c1e3d)
 
 ## Integreren
 ### Basic layout 1
+
 ![Screenshot 2023-10-02 at 12 27 44](https://github.com/xxdaniquee/layout-in-css/assets/128936068/a54331e7-0a80-4879-8d42-667828816752)
 
 ### Basic layout 2
+
 ![Screenshot 2023-10-02 at 12 32 15](https://github.com/xxdaniquee/layout-in-css/assets/128936068/cb0be510-2736-4d8c-9a3a-c41459df1726)
 
 ### Basic layout 3
+
 ![Screenshot 2023-10-02 at 12 40 21](https://github.com/xxdaniquee/layout-in-css/assets/128936068/e59b4d06-aef5-4353-9a13-acb0288d157d)
 
 ### Basic layout 4
+
 ![Screenshot 2023-10-02 at 12 42 55](https://github.com/xxdaniquee/layout-in-css/assets/128936068/f1fd7654-eedf-4d43-bd6c-fd4bf8d887fe)
 
 ### Basic layout 5
